@@ -574,7 +574,7 @@ Examples:
 
 **Output :**
 
-<img src="assets/output_images/image5.png" width="600" height="250">
+<img src="assets/output_images/5.png" width="600" height="250">
 
 
 
@@ -603,7 +603,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image6.png" width="600" height="250">
+<img src="assets/output_images/6.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 300 px -->
 
@@ -621,7 +621,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image7.png" width="600" height="250">
+<img src="assets/output_images/7.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 200 px -->
 
@@ -641,7 +641,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image8.png" width="600" height="250">
+<img src="assets/output_images/8.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 200 px -->
 
@@ -665,7 +665,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image9.png" width="600" height="250">
+<img src="assets/output_images/9.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -685,7 +685,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image10.png" width="600" height="250">
+<img src="assets/output_images/10.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -705,7 +705,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image11.png" width="600" height="250">
+<img src="assets/output_images/11.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -721,7 +721,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image12.png" width="600" height="250">
+<img src="assets/output_images/12.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -739,7 +739,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image13.png">
+<img src="assets/output_images/13.png">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -755,7 +755,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image14.png" width="600" height="250">
+<img src="assets/output_images/14.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -775,7 +775,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image15.png" width="600" height="250">
+<img src="assets/output_images/15.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -795,7 +795,7 @@ HTML mein six heading tags hote hain: `h1` se `h6` tak.
 
 **Output :**
 
-<img src="assets/output_images/image16.png" width="600" height="250">
+<img src="assets/output_images/16.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -815,7 +815,7 @@ Subject: HTML
 
 **Output :**
 
-<img src="assets/output_images/image17.png" width="600" height="250">
+<img src="assets/output_images/17.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 200 px -->
 
@@ -835,7 +835,7 @@ Subject: HTML
 
 **Output :**
 
-<img src="assets/output_images/image18.png" width="600" height="250"> 
+<img src="assets/output_images/18.png" width="600" height="250"> 
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -857,7 +857,7 @@ Subject: HTML
 
 **Output :**
 
-<img src="assets/output_images/image19.png" width="600" height="250">
+<img src="assets/output_images/19.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 200 px -->
 
@@ -878,7 +878,7 @@ Subject: HTML
 
 **Output :**
 
-<img src="assets/output_images/image20.png" width="600" height="250">
+<img src="assets/output_images/20.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
