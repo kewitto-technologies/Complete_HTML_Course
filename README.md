@@ -346,7 +346,7 @@ Har normal HTML document ka ek basic structure hota hai.
 
 **Output:**
 
-<img src="assets/output_images/image2.png" width="600" height="250">
+<img src="assets/output_images/3.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -393,7 +393,7 @@ HTML document ke main elements:
 
 **Output:**
 
-<img src="assets/output_images/image3.png" width="600" height="250">
+<img src="assets/output_images/4.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -449,10 +449,6 @@ Yahan:
 
 - `div` parent element hai.
 - `h1` aur `p` child elements hain.
-
-**Output:**
-
-<img src="assets/output_images/image4.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
