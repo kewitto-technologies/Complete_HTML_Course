@@ -900,7 +900,7 @@ Subject: HTML
 
 **Output :**
 
-<img src="assets/output _images/image21.png" widht="600" height="250">
+<img src="assets/output_images/21.png" widht="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -951,7 +951,7 @@ Internal link same website ke kisi doosre page ko open karta hai.
 
 **Output :**
 
-<img src="assets/output _images/image23.png" width="600" height="250">
+<img src="assets/output_images/23.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 150 px -->
 
@@ -1013,7 +1013,7 @@ Image ko anchor tag ke andar rakhkar clickable banaya ja sakta hai.
 
 **Output :**
 
-<img src="assets/output _images/logo.webp" width="600" height="250">
+<img src="assets/output_images/24.png" width="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 200 px -->
 
@@ -1054,7 +1054,7 @@ Image ko anchor tag ke andar rakhkar clickable banaya ja sakta hai.
 
 **Output :**
 
-<img src="assets/output _images/laptop.jpg" width="400" height="250">
+<img src="assets/output_images/25.png" width="400" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 300 px -->
 
@@ -1121,7 +1121,7 @@ HTML code:
 
 **Output :**
 
-<img src="assets/output _images/flower.jpeg" widht="600" height="250">
+<img src="assets/output_images/26.png" widht="600" height="250">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 250 px -->
 
@@ -1180,7 +1180,7 @@ Isse initial page loading performance improve ho sakti hai.
 
 **Output :**
 
-<img src="assets/output _images/mobile.png" widht="600" height="300">
+<img src="assets/output_images/27.png" widht="600" height="300">
 
 <!-- Add your output screenshot here. Recommended size: 600 × 300 px -->
 
